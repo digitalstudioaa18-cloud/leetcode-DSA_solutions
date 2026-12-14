@@ -46,6 +46,7 @@
 | [0191-number-of-1-bits](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0191-number-of-1-bits/) | Easy |
 | [0268-missing-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0461-hamming-distance](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0461-hamming-distance/) | Easy |
 | [0645-set-mismatch](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0645-set-mismatch/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
