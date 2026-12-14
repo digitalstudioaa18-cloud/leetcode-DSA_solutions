@@ -42,6 +42,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0136-single-number/) | Easy |
+| [0191-number-of-1-bits](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0191-number-of-1-bits/) | Easy |
 | [0268-missing-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0645-set-mismatch](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0645-set-mismatch/) | Easy |
@@ -105,4 +106,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0014-longest-common-prefix/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0191-number-of-1-bits](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0191-number-of-1-bits/) | Easy |
 <!---LeetCode Topics End-->
