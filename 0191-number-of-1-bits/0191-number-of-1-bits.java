@@ -3,8 +3,10 @@ class Solution {
          int c = 0;
         while(n > 0)
         {
-            n = n & (n - 1);
-            c++;
+            int last = n & 1;
+            if(last == 1)
+                c++;
+            n = n >> 1;
         }
         return c;
     }
