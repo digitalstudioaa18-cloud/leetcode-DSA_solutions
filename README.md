@@ -32,6 +32,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0168-excel-sheet-column-title](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0231-power-of-two](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0268-missing-number/) | Easy |
 ## Binary Search
@@ -96,6 +97,7 @@
 | [0014-longest-common-prefix](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0058-length-of-last-word](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0058-length-of-last-word/) | Easy |
 | [0125-valid-palindrome](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0125-valid-palindrome/) | Easy |
+| [0168-excel-sheet-column-title](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0709-to-lower-case](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0709-to-lower-case/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/1108-defanging-an-ip-address/) | Easy |
