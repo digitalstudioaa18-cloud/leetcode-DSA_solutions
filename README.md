@@ -35,6 +35,7 @@
 | [0168-excel-sheet-column-title](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0231-power-of-two](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0268-missing-number/) | Easy |
+| [0728-self-dividing-numbers](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0728-self-dividing-numbers/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
