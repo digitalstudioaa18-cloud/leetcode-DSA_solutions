@@ -32,6 +32,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0231-power-of-two](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0268-missing-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -44,6 +45,7 @@
 | [0136-single-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0136-single-number/) | Easy |
 | [0190-reverse-bits](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0191-number-of-1-bits/) | Easy |
+| [0231-power-of-two](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0461-hamming-distance](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0461-hamming-distance/) | Easy |
@@ -113,4 +115,8 @@
 | ------- | ------- |
 | [0190-reverse-bits](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0191-number-of-1-bits/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
