@@ -20,6 +20,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0067-add-binary/) | Medium |
 | [1920-build-array-from-permutation](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -34,6 +35,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0013-roman-to-integer/) | Easy |
+| [0067-add-binary](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0067-add-binary/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0231-power-of-two](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0268-missing-number/) | Easy |
@@ -46,6 +48,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0067-add-binary/) | Medium |
 | [0136-single-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0136-single-number/) | Easy |
 | [0190-reverse-bits](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0191-number-of-1-bits/) | Easy |
@@ -100,6 +103,7 @@
 | [0013-roman-to-integer](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0058-length-of-last-word](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0058-length-of-last-word/) | Easy |
+| [0067-add-binary](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0067-add-binary/) | Medium |
 | [0125-valid-palindrome](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
