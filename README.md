@@ -26,6 +26,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0013-roman-to-integer/) | Easy |
+| [0202-happy-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0268-missing-number/) | Easy |
 | [0442-find-all-duplicates-in-an-array](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
@@ -37,6 +38,7 @@
 | [0013-roman-to-integer](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0067-add-binary](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0067-add-binary/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0168-excel-sheet-column-title/) | Easy |
+| [0202-happy-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0202-happy-number/) | Easy |
 | [0231-power-of-two](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0268-missing-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0728-self-dividing-numbers/) | Easy |
@@ -75,6 +77,7 @@
 | [0075-sort-colors](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0125-valid-palindrome/) | Easy |
+| [0202-happy-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0202-happy-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0905-sort-array-by-parity/) | Easy |
@@ -87,6 +90,7 @@
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0202-happy-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0202-happy-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
