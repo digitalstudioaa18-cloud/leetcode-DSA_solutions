@@ -1,9 +1,11 @@
 class Solution {
     public boolean isHappy(int n) {
-        int s = sqsum(n);
-        while(s > 9)
-        s = sqsum(s);
-        return s == 1 || s ==7;
+        int slow = n, fast = n;
+        do{
+            slow = sqsum(slow);
+            fast = sqsum(sqsum(fast));
+        } while(slow != fast);
+        return slow == 1;
     }
     static int sqsum(int n)
     {
