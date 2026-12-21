@@ -42,6 +42,7 @@
 | [0231-power-of-two](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0268-missing-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0728-self-dividing-numbers/) | Easy |
+| [1492-the-kth-factor-of-n](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -133,4 +134,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0231-power-of-two/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1492-the-kth-factor-of-n](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
+## Prime Factorization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1492-the-kth-factor-of-n](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
 <!---LeetCode Topics End-->
