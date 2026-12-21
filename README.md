@@ -9,6 +9,7 @@
 | [0088-merge-sorted-array](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0136-single-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0136-single-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0238-product-of-array-except-self](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0268-missing-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0442-find-all-duplicates-in-an-array](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
@@ -142,4 +143,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/digitalstudioaa18-cloud/leetcode-DSA_solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 <!---LeetCode Topics End-->
